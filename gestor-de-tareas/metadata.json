@@ -1,0 +1,6 @@
+{
+  "name": "Gestor de Tareas",
+  "description": "Una aplicación limpia y moderna para administrar tus tareas diarias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
